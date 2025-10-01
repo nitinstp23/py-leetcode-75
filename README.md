@@ -1,2 +1,2 @@
-# py-leetcode-75
-Leetcode 75 solutions in Python
+# Leetcode 75 solutions in Python
+Link: https://leetcode.com/studyplan/leetcode-75/

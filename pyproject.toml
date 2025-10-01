@@ -1,0 +1,7 @@
+[project]
+name = "py-leetcode-75"
+version = "0.1.0"
+description = "Leetcode 75 solutions in Python"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
