@@ -67,7 +67,8 @@ class MergeAlternately:
             i+=1
 
         return result
-    
+
+# Runtime complexity: O(max(N, M))
 print(MergeAlternately().run("abc", "pqr"))
 print(MergeAlternately().run("ab", "pqrs"))
 print(MergeAlternately().run("abcd", "pq"))
